@@ -22,7 +22,7 @@
             <div class="mb-3">
               <label for="username" class="form-label">Username</label>
               <input type="text" class="form-control" [class.is-invalid]="isFieldInvalid('username')" id="username"
-                formControlName="username" placeholder="Ingrese el username">
+                formControlName="username" placeholder="Usuario para iniciar sesión">
               <div class="invalid-feedback" *ngIf="isFieldInvalid('username')">
                 {{ getErrorMessage('username') }}
               </div>

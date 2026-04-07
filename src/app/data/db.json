@@ -2,73 +2,73 @@
   "users": [
     {
       "id": "1",
-      "fullname": "John Doe 2",
-      "username": "john.doe",
-      "password": "password123",
+      "fullname": "Pedro Perez",
+      "username": "Pperez",
+      "password": "Pedro2026**",
       "role": "USER"
     },
     {
       "id": "2",
-      "fullname": "Jane Smith",
-      "username": "jane.smith",
-      "password": "password123",
+      "fullname": "Daniela Gil",
+      "username": "Dgil",
+      "password": "Daniela2026**",
       "role": "ADMIN"
     },
     {
       "id": "3",
-      "fullname": "Mike Johnson",
-      "username": "mike.j",
-      "password": "password123",
+      "fullname": "Monica Cortez",
+      "username": "Mcortez",
+      "password": "Monica2026**",
       "role": "USER"
     },
     {
       "id": "4",
-      "fullname": "Sarah Williams",
-      "username": "sarah.w",
-      "password": "password123",
+      "fullname": "Sarah Pedraza",
+      "username": "Spedraza",
+      "password": "Sarah2026**",
       "role": "USER"
     },
     {
       "id": "5",
-      "fullname": "David Brown",
-      "username": "david.b",
-      "password": "password123",
+      "fullname": "Doris Sibaute",
+      "username": "Dsibaute",
+      "password": "Doris2026**",
       "role": "USER"
     },
     {
       "id": "6",
-      "fullname": "Lisa Anderson",
-      "username": "lisa.a",
-      "password": "password123",
+      "fullname": "Abad Rosado",
+      "username": "Arosado",
+      "password": "Abad2026**",
       "role": "ADMIN"
     },
     {
       "id": "7",
-      "fullname": "Robert Wilson",
-      "username": "robert.w",
-      "password": "password123",
+      "fullname": "Roberto Farell",
+      "username": "RFarell",
+      "password": "Roberto2026**",
       "role": "USER"
     },
     {
       "id": "8",
       "fullname": "Emily Davis",
-      "username": "emily.d",
-      "password": "password123",
+      "username": "EDavis",
+      "password": "Emily2026**",
       "role": "USER"
     },
     {
       "id": "9",
-      "fullname": "Thomas Miller",
-      "username": "thomas.m",
-      "password": "password123",
+      "fullname": "Teresa Mendoza",
+      "username": "Tmendoza",
+      "password": "Teresa2026**",
       "role": "USER"
     },
     {
-      "id": "QUMtSy33Yxs",
-      "fullname": "Felix Zelaya",
-      "username": "fazozela",
-      "password": "1234",
-      "role": "ADMIN"
+      "id": "EtF7cHtQccw",
+      "fullname": "julia gil",
+      "username": "Jgil",
+      "password": "julia2026**",
+      "role": "USER"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
